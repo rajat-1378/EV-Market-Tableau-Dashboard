@@ -1,9 +1,9 @@
-# EV Market Performance Dashboard & Story
+# Electric Vehicle Market Performance & Insights
 
-An interactive Tableau project analyzing the electric vehicle market, featuring 3 key performance indicators (KPIs) and 7 analytical visualizations (including pie, donut, and comparative charts) combined into a unified dashboard and structured data story.
+An interactive Tableau project analyzing the electric vehicle market (**1.47B** total annual sales units, **18.0K** unique models, and **4.09** average customer rating), featuring 3 KPIs and 7 visualizations combined into a unified dashboard and structured data story.
 
 ## Dashboard Preview
-![EV Market Dashboard Preview](Screenshot%20(9).png)
+![Electric Vehicle Market Performance & Insights](Screenshot%20(9).png)
 
-## Files Included
+## Project Files
 * **`EV Market Performance Story.twbx`** – Complete Tableau Packaged Workbook containing the dataset, worksheets, dashboard, and interactive story.
